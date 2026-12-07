@@ -64,7 +64,7 @@ dim_client ── engagement_lines ── dim_vertical
 
 `powerbi/dax_measures.dax` has the measures: Achievement %, RAG Status, FY Outlook (with win-rate and price-rise what-if parameters), Forecast Accuracy %, Forecast Bias %, DSO Days, Overdue, Gross Margin % and Top 10 Client Share. `powerbi/theme.json` is the navy and gold report theme.
 
-**Report pages** (live at https://aniketvpatil1144.github.io/#growth)
+**Report pages**
 
 1. **Overview**: KPI cards, actual vs forecast vs target by month, achievement by vertical, revenue by client type, engagement type and top clients
 2. **Verticals**: RAG scorecard, achievement heatmap by month, revenue by vertical
