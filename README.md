@@ -4,7 +4,6 @@ A monthly revenue tracker for a sample digital agency with **6 service verticals
 
 > **Demo project:** all data here is made-up sample data that I generated to show my approach. Client names are generic ("Skincare brand A") and no real business is represented.
 
-🔗 **Live 7-page interactive tracker:** https://aniketvpatil1144.github.io/#growth
 
 ---
 
@@ -79,4 +78,3 @@ Filters for period, vertical and client type apply across pages, and clicking a 
 
 ---
 
-Built by **Aniket Patil**, Senior Data Analyst · [Portfolio](https://aniketvpatil1144.github.io) · [LinkedIn](https://www.linkedin.com/in/aniket-v-patil)
